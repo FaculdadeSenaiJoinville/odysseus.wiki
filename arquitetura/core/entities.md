@@ -1,0 +1,1 @@
+falando das core entities
