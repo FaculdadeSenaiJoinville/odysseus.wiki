@@ -1,6 +1,6 @@
 descrição diretório modules
 
 <ul>
-    <li>[auth](modules/auth.md)</li>
-    <li>[users](modules/users.md)</li>
+    <li>[[auth]]</li>
+    <li>[[users]]</li>
 </ul>
