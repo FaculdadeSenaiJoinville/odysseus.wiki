@@ -1,7 +1,7 @@
 descrição diretório "src"
 
 <ul>
-    <li>[[common]]</li>
+    <li><a href="./common">common</a></li>
     <li>[[core]]</li>
     <li>[[modules]]</li>
 </ul>
