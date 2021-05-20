@@ -2,20 +2,20 @@ Página que mostra a arquitetura base
 
 <ul>
 	<li>
-		[pes-back](arquitetura/pes-back.md)
+		[[pes-back]]
 		<ul>
-			<li>[scripts](arquitetura/scripts.md</li>
+			<li>[[scripts]]</li>
 			<li>
-				[src](arquitetura/src.md)
+				[[src]]
 				<ul>
 					<li>
-						[common](arquitetura/common.md)
+						[[common]]
 					</li>
 					<li>
-						[core](arquitetura/core.md)
+						[[core]]
 					</li>
 					<li>
-						[modules](arquitetura/modules.md)
+						[[modules]]
 					</li>
 				</ul>
 			</li>
