@@ -6,4 +6,4 @@ Documentações
 Guia do Desenvolvedor
 - [Padrão de Commit](PadraoCommit)
 - [Padrão de Código](PadraoCodigo)
-- [Arquitetura do Projeto](Arquitetura.md)
+- [Arquitetura do Projeto](Arquitetura)
