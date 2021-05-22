@@ -31,15 +31,15 @@ Esse projeto se trata do back-end do sistema da Escola Sistêmica.
 - **[TypeScript com NodeJS do jeito certo! | Diego Fernandes](https://www.youtube.com/watch?v=aTf8QTjw4RE)**
 
 
-####NestJS
+#### NestJS
 - Playlist: **[NestJS](https://www.youtube.com/playlist?list=PLryJIoSncQyNzHHbHMPQkjPRP3Kv0ICnq)**
 
-####TypeORM
+#### TypeORM
 - Playlist: **[Curso de TypeORM e TypeScript](https://www.youtube.com/playlist?list=PLDqnSpzNKDvn-3cpMf3yPn7gTnb3ooy4b)**
 - **[Aula 22 - Como integrar uma API em NestJS com MySQL usando TypeORM?](https://www.youtube.com/watch?v=vOrHFPz7QDA&t=549s)**
 
-####Jest
+#### Jest
 - **[Testes unitários, mocks e cobertura de testes com Jest | NestJS com GraphQL #4](https://www.youtube.com/watch?v=T47Djfzd9bU)**
 
-####Swagger
+#### Swagger
 - **[NestJS + Swagger | Como integrar o Swagger em uma aplicação Nest | Aula 03](https://www.youtube.com/watch?v=KDAwfMR0inQ)**
