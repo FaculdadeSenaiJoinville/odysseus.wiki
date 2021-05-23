@@ -1,5 +1,11 @@
-Presumindo que você já tenha clonado o projeto (você fez isso né?), vamos checar alguns requisitos **importantíssimos**:
- 
+Aqui estão os passos necessários para rodar o projeto pela primeira vez.
+
+:warning: **Atenção:** É necessário que você tenha alguns conhecimentos básicos de terminal para continuar, mas não tenha medo, dê uma olhada em [Como Usar o Terminal](Terminal) caso ache necessário.
+
+Antes de continuar, vamos checar alguns requisitos **importantíssimos**:
+
+- **Git**
+  - Parece bobo, mas checa aí se está com o git instalado mesmo.
 - **Node.js**
   - Certifique-se de estar com o **Node.js 12.18.2** instalado na sua máquina.
 - **Yarn**
@@ -11,9 +17,12 @@ Presumindo que você já tenha clonado o projeto (você fez isso né?), vamos ch
 
 Caso você não atenda à alguns (ou nenhum) dos requisitos acima, dê uma olhada na <a href="Home">Home</a>, lá você encontrará os links que precisa.
 
-**Atenção:** É necessário que você tenha alguns conhecimentos básicos de terminal para continuar, mas não tenha medo, dê uma olhada em [Como Usar o Terminal](Terminal) caso ache necessário.
-
 ## Começando
+
+Primeiro de tudo você deve ter o projeto clonado na sua máquina, para fazer isso basta usar o seguinte comando no diretório em que desejar:
+```
+git clone https://github.com/FaculdadeSenaiJoinville/pes-back.git
+```
 
 ### - Configurando o ".env"
 
