@@ -1,7 +1,7 @@
 # Helpers
 Helpers são classes auxiliares que possuem funções simples que não fazem parte do fluxo principal da aplicação, mas alguns modulos podem depender delas.
 
-> **Atenção:** Neste diretório deverão ser inseridos apenas helpers globais, ou seja, helpers que podem ser utilizados por qualquer modulo do sistema. Helpers específicos de um módulo devem ser criados dentro da pasta "utils" do próprio múdulo. Ex: "users/utils/user.helper.ts"
+> :warning: **Atenção:** Neste diretório deverão ser inseridos apenas helpers globais, ou seja, helpers que podem ser utilizados por qualquer modulo do sistema. Helpers específicos de um módulo devem ser criados dentro da pasta "utils" do próprio múdulo. Ex: "users/utils/user.helper.ts"
 
 # Criando um helper
 Para criar um helper é bem simples, basta criar um arquivo com a extensão "helper.ts" neste diretório dentro da pasta "classes", a estrutura do arquivo deve seguir um padrão de classe injetável do NestJS.
