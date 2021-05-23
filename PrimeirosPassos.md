@@ -1,4 +1,4 @@
-Presumindo que você já tenha clonado o projeto (você fez isso né?), vamos checar algumas requisitos **importantíssimos**:
+Presumindo que você já tenha clonado o projeto (você fez isso né?), vamos checar alguns requisitos **importantíssimos**:
  
 - **Node.js**
   - Certifique-se de estar com o **Node.js 12.18.2** instalado na sua máquina.
