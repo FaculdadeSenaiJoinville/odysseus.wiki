@@ -11,7 +11,7 @@ Presumindo que você já tenha clonado o projeto (você fez isso né?), vamos ch
 
 Caso você não atenda à alguns (ou nenhum) dos requisitos acima, dê uma olhada na <a href="Home">Home</a>, lá você encontrará os links que precisa.
 
-**Atenção:** É necessário que você tenha alguns conhecimentos básicos de terminal para continuar, mas não tenha medo, dê uma olhada em [
+**Atenção:** É necessário que você tenha alguns conhecimentos básicos de terminal para continuar, mas não tenha medo, dê uma olhada em [Como Usar o Terminal](Terminal) caso ache necessário.
 
 ## Começando
 
@@ -35,7 +35,7 @@ MYSQL_PASSWORD=  <senha do mysql>
 MYSQL_DATABASE=  <nome da base de dados>
 ```
 
-Ainda tem dúvidas? Abaixo tem um exemplo com dados preenchidos, mas você também pode dar uma checada na página [Configurando os bancos](ConfigBancos).
+Ainda tem dúvidas? Abaixo tem um exemplo com dados preenchidos, mas você também pode dar uma checada na página [Configurando os Bancos](ConfigBancos).
 
 ```
 JWT_KEY=f2c106ab741b352f77e0bf2c3245291c
@@ -55,7 +55,7 @@ MYSQL_DATABASE=db_school
 
 ### - Instalação
 
-Para instalar as dependências basta somente rodar o seguinte comando:
+Para instalar as dependências basta somente rodar o seguinte comando na raiz do projeto:
 ```
 yarn install
 ```
@@ -64,7 +64,7 @@ Isso pode demorar um pouco dependendo do tamanho do projeto, então não se preo
 
 ### - Fazendo a mágica
 
-Com os valores setados no ".env", agora você deverá rodar o seguinte comando:
+Com os valores setados no ".env", agora você deverá rodar o seguinte comando na raiz do projeto:
 ```
 yarn database:magic
 ```
@@ -77,11 +77,11 @@ O "database:magic" é apenas um comando criado dentro do **package.json**, o que
 - `mysql:migration:run`
   - Esse comando irá rodar todas as migrations já existentes para o MySQL, assim deixando seu banco de dados o mais atualizado o possível para não ter problemas na execução.
 
-Você pode executar qualquer um desses comandos de maneira individual, basta adicionar o **"yarn"** antes do nome do comando.
+Você pode executar qualquer um desses comandos de maneira individual, basta adicionar o **"yarn"** antes do nome do comando e executá-lo na raiz do projeto.
 
 ### - Executando o projeto (finalmente)
 
-Basta digitar o seguinte comando:
+Basta digitar o seguinte comando no diretório do projeto:
 ```
 yarn dev
 ```
