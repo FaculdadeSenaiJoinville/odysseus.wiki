@@ -1,6 +1,6 @@
 Aqui estão os passos necessários para rodar o projeto pela primeira vez.
 
-:warning: **Atenção:** É necessário que você tenha alguns conhecimentos básicos de terminal para continuar, mas não tenha medo, dê uma olhada em [Como Usar o Terminal](Terminal) caso ache necessário.
+> :warning: **Atenção:** É necessário que você tenha alguns conhecimentos básicos de terminal para continuar, mas não tenha medo, dê uma olhada em [Como Usar o Terminal](Terminal) caso ache necessário.
 
 Antes de continuar, vamos checar alguns requisitos **importantíssimos**:
 
