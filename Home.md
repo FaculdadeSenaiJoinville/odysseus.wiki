@@ -2,7 +2,7 @@
 
 Esse projeto se trata do back-end do sistema da Escola Sistêmica.
 
-É recomendado utilizar o **VS Code** e **Node 12.18.2** para o desenvolvimento.
+É recomendado utilizar o **VS Code** para o desenvolvimento.
 
 ## Tecnologias
 
