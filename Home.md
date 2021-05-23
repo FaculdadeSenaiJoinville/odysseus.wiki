@@ -2,7 +2,7 @@
 
 Esse projeto se trata do back-end do sistema da Escola Sistêmica.
 
-É recomendado utilizar o **VS Code** para o desenvolvimento.
+É recomendado utilizar o **VS Code** no desenvolvimento para evitar problemas de incompatibilidade.
 
 ## Tecnologias
 
