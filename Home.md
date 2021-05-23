@@ -8,6 +8,8 @@ Esse projeto se trata do back-end do sistema da Escola Sistêmica.
 
 - **[Node.js](https://nodejs.org/en/docs/)** 12.18.2
   - Uma "plataforma" utilizada para permitir o desenvolvimento back-end com JavaScript.
+- **[Yarn](https://yarnpkg.com/getting-started)**
+  - Uma alternativa ao NPM, famoso gerenciador de pacotes para Node.
 - **[TypeScript](https://www.typescriptlang.org/docs/)**
   - Um "superset" criado pela Microsoft para adicionar tipagem estática ao JavaScript.
 - **[NestJS](https://docs.nestjs.com/)**
@@ -25,6 +27,9 @@ Esse projeto se trata do back-end do sistema da Escola Sistêmica.
 - **[O que é JavaScript?](https://www.youtube.com/watch?v=NaVSbnnV75Qhttps://www.youtube.com/watch?v=NaVSbnnV75Q)**
 - **[O que é Node JS?](https://www.youtube.com/watch?v=GKR6uSvEj8w)**
 - Playlist: **[Série API NodeJS](https://www.youtube.com/playlist?list=PL85ITvJ7FLoiXVwHXeOsOuVppGbBzo2dp)**
+
+#### Yarn
+- **[Yarn - Uma alternativa gerenciador de pacotes NPM](https://www.youtube.com/watch?v=3BPfDo4arHc)**
 
 #### TypeScript
 - **[TypeScript // Dicionário do Programador](https://www.youtube.com/watch?v=gmupEp468lY)**
