@@ -75,11 +75,11 @@ Isso pode demorar um pouco dependendo do tamanho do projeto, então não se preo
 
 Com os valores setados no ".env", agora você deverá rodar o seguinte comando na raiz do projeto:
 ```
-yarn database:magic
+yarn db:magic
 ```
 Este comando irá rodar o que é necessário para finalizar os preparativos do seu ambiente, mas como a intenção aqui é aprender, segue a explicação sobre esse comando:
 
-O "database:magic" é apenas um comando criado dentro do **package.json**, o que ele faz é basicamente rodar uma sequencia de outros comandos (também presentes no **package.json**) referentes aos bancos de dados, sendo eles:
+O "db:magic" é apenas um comando criado dentro do **package.json**, o que ele faz é basicamente rodar uma sequencia de outros comandos (também presentes no **package.json**) referentes aos bancos de dados, sendo eles:
 
 - `ormconfig:generate`
   - Esse comando gera um arquivo chamado **ormconfig.json** na raiz do projeto, ele é essencial para algumas funcionalidades do Typeorm, como a execução de migrations, por exemplo.
