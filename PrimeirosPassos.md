@@ -12,8 +12,6 @@ Antes de continuar, vamos checar alguns requisitos **importantíssimos**:
   - Certifique-se de estar com o **Yarn** instalado **globalmente** na sua máquina.
 - **MySQL**
   - Certifique-se de ter o **MySQL** em sua máquina ou em algum servidor para desenvolvimento.
-- **MongoDB**
-  - Certifique-se de ter o **MongoDB** em sua máquina ou em algum servidor para desenvolvimento.
 
 Caso você não atenda à alguns (ou nenhum) dos requisitos acima, dê uma olhada na <a href="Home">Home</a>, lá você encontrará os links que precisa.
 
@@ -31,12 +29,6 @@ Você deverá criar um arquivo **".env"** na raiz do projeto, seguindo o modelo 
 ```
 JWT_KEY=  <string com dígitos "aleatórios", em ambiente de desenvolvimento pode ser qualquer coisa>
 
-MONGO_USER=  <usuário do mongo>
-MONGO_PASSWORD=  <senha do mongo>
-MONGO_CLUSTER=  <nome do cluster>
-MONGO_URL_CONFIG=  <caracteres (sem contar ".") que ficam entre o nome do cluster e o ".mongodb.net" na url>
-MONGO_DATABASE=  <nome da base de dados>
-
 MYSQL_HOST=  <onde o banco está hospedado, em ambiente de desenvolvimento o valor é "localhost">
 MYSQL_PORT=  <porta de acesso do banco>
 MYSQL_USER=  <usuário do mysql>
@@ -48,12 +40,6 @@ Ainda tem dúvidas? Abaixo tem um exemplo com dados preenchidos, mas você tamb�
 
 ```
 JWT_KEY=f2c106ab741b352f77e0bf2c3245291c
-
-MONGO_USER=root
-MONGO_PASSWORD=root
-MONGO_CLUSTER=teste
-MONGO_URL_CONFIG=bhapi
-MONGO_DATABASE=db_school
 
 MYSQL_HOST=localhost
 MYSQL_PORT=3306
