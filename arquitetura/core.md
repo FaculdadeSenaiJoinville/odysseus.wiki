@@ -1,5 +1,3 @@
-descrição diretório core
-
 <ul>
     <li>[[database]]</li>
     <li>[[decorators]]</li>
