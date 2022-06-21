@@ -1,1 +1,1 @@
-descrição diretório scripts
+ 
